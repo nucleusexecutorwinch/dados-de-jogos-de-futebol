@@ -1,0 +1,63 @@
+{
+ "name": "Spain Primera División 2025/26",
+ "matches": [
+  {
+   "round": "Matchday 1",
+   "date": "2025-08-15",
+   "time": "19:00",
+   "team1": "Girona FC",
+   "team2": "Rayo Vallecano de Madrid",
+   "score": {
+    "ft": [
+     1,
+     3
+    ],
+    "ht": [
+     0,
+     3
+    ]
+   }
+  },
+  {
+   "round": "Matchday 1",
+   "date": "2025-08-15",
+   "time": "21:30",
+   "team1": "Villarreal CF",
+   "team2": "Real Oviedo",
+   "score": {
+    "ft": [
+     2,
+     0
+    ],
+    "ht": [
+     2,
+     0
+    ]
+   }
+  },
+  {
+   "round": "Matchday 1",
+   "date": "2025-08-16",
+   "time": "19:30",
+   "team1": "RCD Mallorca",
+   "team2": "FC Barcelona",
+   "score": {
+    "ft": [
+     0,
+     3
+    ],
+    "ht": [
+     0,
+     2
+    ]
+   }
+  },
+  {
+   "round": "Matchday 38",
+   "date": "2026-05-24",
+   "time": "21:00",
+   "team1": "Time A",
+   "team2": "Time B"
+  }
+ ]
+}
